@@ -1,0 +1,7 @@
+version: "0.1.0"
+license: "MIT"
+description: color detect model.
+url: https://github.com/espressif/esp-dl/tree/master/models/color_detect
+dependencies: 
+  espressif/opencv:
+    git: https://github.com/100312dog/esp-opencv-component.git
